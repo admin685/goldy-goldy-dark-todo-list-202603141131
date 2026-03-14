@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><img src="https://img.recraft.ai/uC-JbvrwDt1TCGlktNF1MTNTg8fShGoEyjMd2r8qRwc/rs:fit:1024:1024:0/raw:1/plain/abs://external/images/6429a1a7-fc23-462f-bd1c-decf1c036a46" alt="Logo" class="navbar-logo" style="height:40px;width:auto;"></div>
+        <span class="nav-title">Todo List</span>
+    </nav>
+
+    <section class="hero" style="background-image:url('https://replicate.delivery/xezq/PyfxgRnrDsVfqk5beIFXSiAVLrTfvzpvlD5Gtu9dOS2xNeFyC/out-0.webp');background-size:cover;background-position:center;">
+        <div class="hero-content">
+            <h1>Dark Todo List</h1>
+            <p>Organize your tasks with style</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="card todo-container fade-in">
+            <div class="input-section">
+                <input 
+                    type="text" 
+                    id="todo-input" 
+                    class="todo-input" 
+                    placeholder="What needs to be done?" 
+                    autocomplete="off"
+                >
+                <button id="add-btn" class="button btn-primary">Add</button>
+            </div>
+
+            <ul id="todo-list" class="todo-list"></ul>
+
+            <footer class="todo-footer util-space-between">
+                <span id="items-left" class="items-count">0 items left</span>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <button id="clear-completed" class="clear-btn">Clear completed</button>
+            </footer>
+        </div>
+
+        <div class="card instructions fade-in">
+            <h3>How to use</h3>
+            <ul>
+                <li>Type a task and press Enter or click Add</li>
+                <li>Click the circle to mark as complete</li>
+                <li>Click × to delete a task</li>
+                <li>Use filters to view specific tasks</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>Double-click to edit a task</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
